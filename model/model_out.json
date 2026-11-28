@@ -1,0 +1,606 @@
+{
+ "results": {
+  "bau": {
+   "channels": [
+    {
+     "key": "club",
+     "channel": "Club Squad League (college clubs)",
+     "regs": 450,
+     "show": 85.6,
+     "visitors": 385,
+     "spend": 31000,
+     "cpv": 81
+    },
+    {
+     "key": "amb",
+     "channel": "Campus ambassadors (long-tail colleges)",
+     "regs": 520,
+     "show": 75.0,
+     "visitors": 390,
+     "spend": 42000,
+     "cpv": 108
+    },
+    {
+     "key": "react",
+     "channel": "Past-attendee reactivation",
+     "regs": 0,
+     "show": 85.0,
+     "visitors": 0,
+     "spend": 0,
+     "cpv": null
+    },
+    {
+     "key": "organic",
+     "channel": "Organic search + fest listings",
+     "regs": 250,
+     "show": 78.0,
+     "visitors": 195,
+     "spend": 14000,
+     "cpv": 72
+    },
+    {
+     "key": "community",
+     "channel": "Community groups",
+     "regs": 200,
+     "show": 82.5,
+     "visitors": 165,
+     "spend": 16000,
+     "cpv": 97
+    },
+    {
+     "key": "paid",
+     "channel": "Paid social (retarget only)",
+     "regs": 680,
+     "show": 50.0,
+     "visitors": 340,
+     "spend": 93000,
+     "cpv": 274
+    },
+    {
+     "key": "creator",
+     "channel": "Creators (paid per verified visitor)",
+     "regs": 350,
+     "show": 50.0,
+     "visitors": 175,
+     "spend": 59000,
+     "cpv": 337
+    },
+    {
+     "key": "ref",
+     "channel": "Squad referrals",
+     "regs": 350,
+     "show": 78.6,
+     "visitors": 275,
+     "spend": 19000,
+     "cpv": 69
+    }
+   ],
+   "registrations": 2800,
+   "registered_visitors": 1925,
+   "walkins": 125,
+   "unique_visitors": 2050,
+   "spend": 274000,
+   "budget": 300000,
+   "cost_per_visitor": 134,
+   "blended_show": 68.8,
+   "leads_needed": 3500,
+   "peak_day": 1430,
+   "peak_hour_arrivals": 400,
+   "both_day_visitors": 725,
+   "penetration_pct": 0.45,
+   "ops_spend": 0
+  },
+  "base": {
+   "channels": [
+    {
+     "key": "club",
+     "channel": "Club Squad League (college clubs)",
+     "regs": 1485,
+     "show": 89.6,
+     "visitors": 1331,
+     "spend": 84550,
+     "cpv": 64
+    },
+    {
+     "key": "amb",
+     "channel": "Campus ambassadors (long-tail colleges)",
+     "regs": 540,
+     "show": 80.1,
+     "visitors": 433,
+     "spend": 43615,
+     "cpv": 101
+    },
+    {
+     "key": "react",
+     "channel": "Past-attendee reactivation",
+     "regs": 430,
+     "show": 89.1,
+     "visitors": 384,
+     "spend": 6458,
+     "cpv": 17
+    },
+    {
+     "key": "organic",
+     "channel": "Organic search + fest listings",
+     "regs": 300,
+     "show": 82.8,
+     "visitors": 249,
+     "spend": 16800,
+     "cpv": 68
+    },
+    {
+     "key": "community",
+     "channel": "Community groups",
+     "regs": 240,
+     "show": 86.9,
+     "visitors": 209,
+     "spend": 19200,
+     "cpv": 92
+    },
+    {
+     "key": "paid",
+     "channel": "Paid social (retarget only)",
+     "regs": 186,
+     "show": 75.6,
+     "visitors": 141,
+     "spend": 30000,
+     "cpv": 213
+    },
+    {
+     "key": "creator",
+     "channel": "Creators (paid per verified visitor)",
+     "regs": 200,
+     "show": 57.6,
+     "visitors": 115,
+     "spend": 17293,
+     "cpv": 150
+    },
+    {
+     "key": "ref",
+     "channel": "Squad referrals",
+     "regs": 751,
+     "show": 83.4,
+     "visitors": 626,
+     "spend": 26294,
+     "cpv": 42
+    }
+   ],
+   "registrations": 4133,
+   "registered_visitors": 3487,
+   "walkins": 226,
+   "unique_visitors": 3714,
+   "spend": 269210,
+   "budget": 300000,
+   "cost_per_visitor": 72,
+   "blended_show": 84.4,
+   "leads_needed": 5167,
+   "peak_day": 2591,
+   "peak_hour_arrivals": 725,
+   "both_day_visitors": 1313,
+   "penetration_pct": 0.81,
+   "ops_spend": 25000
+  },
+  "stretch": {
+   "channels": [
+    {
+     "key": "club",
+     "channel": "Club Squad League (college clubs)",
+     "regs": 2535,
+     "show": 91.4,
+     "visitors": 2318,
+     "spend": 136050,
+     "cpv": 59
+    },
+    {
+     "key": "amb",
+     "channel": "Campus ambassadors (long-tail colleges)",
+     "regs": 850,
+     "show": 82.5,
+     "visitors": 701,
+     "spend": 68654,
+     "cpv": 98
+    },
+    {
+     "key": "react",
+     "channel": "Past-attendee reactivation",
+     "regs": 574,
+     "show": 93.5,
+     "visitors": 537,
+     "spend": 8610,
+     "cpv": 16
+    },
+    {
+     "key": "organic",
+     "channel": "Organic search + fest listings",
+     "regs": 375,
+     "show": 85.0,
+     "visitors": 319,
+     "spend": 21000,
+     "cpv": 66
+    },
+    {
+     "key": "community",
+     "channel": "Community groups",
+     "regs": 300,
+     "show": 88.8,
+     "visitors": 266,
+     "spend": 24000,
+     "cpv": 90
+    },
+    {
+     "key": "paid",
+     "channel": "Paid social (retarget only)",
+     "regs": 186,
+     "show": 78.2,
+     "visitors": 146,
+     "spend": 30000,
+     "cpv": 206
+    },
+    {
+     "key": "creator",
+     "channel": "Creators (paid per verified visitor)",
+     "regs": 293,
+     "show": 61.2,
+     "visitors": 180,
+     "spend": 26928,
+     "cpv": 150
+    },
+    {
+     "key": "ref",
+     "channel": "Squad referrals",
+     "regs": 1544,
+     "show": 85.5,
+     "visitors": 1320,
+     "spend": 54040,
+     "cpv": 41
+    }
+   ],
+   "registrations": 6658,
+   "registered_visitors": 5786,
+   "walkins": 376,
+   "unique_visitors": 6161,
+   "spend": 399282,
+   "budget": 400000,
+   "cost_per_visitor": 65,
+   "blended_show": 86.9,
+   "leads_needed": 8322,
+   "peak_day": 4298,
+   "peak_hour_arrivals": 1202,
+   "both_day_visitors": 2179,
+   "penetration_pct": 1.35,
+   "ops_spend": 30000
+  },
+  "downside": {
+   "channels": [
+    {
+     "key": "club",
+     "channel": "Club Squad League (college clubs)",
+     "regs": 1012,
+     "show": 85.6,
+     "visitors": 866,
+     "spend": 70375,
+     "cpv": 81
+    },
+    {
+     "key": "amb",
+     "channel": "Campus ambassadors (long-tail colleges)",
+     "regs": 540,
+     "show": 75.0,
+     "visitors": 405,
+     "spend": 43615,
+     "cpv": 108
+    },
+    {
+     "key": "react",
+     "channel": "Past-attendee reactivation",
+     "regs": 287,
+     "show": 85.0,
+     "visitors": 244,
+     "spend": 4305,
+     "cpv": 18
+    },
+    {
+     "key": "organic",
+     "channel": "Organic search + fest listings",
+     "regs": 300,
+     "show": 78.0,
+     "visitors": 234,
+     "spend": 16800,
+     "cpv": 72
+    },
+    {
+     "key": "community",
+     "channel": "Community groups",
+     "regs": 240,
+     "show": 82.5,
+     "visitors": 198,
+     "spend": 19200,
+     "cpv": 97
+    },
+    {
+     "key": "paid",
+     "channel": "Paid social (retarget only)",
+     "regs": 186,
+     "show": 70.0,
+     "visitors": 131,
+     "spend": 30000,
+     "cpv": 230
+    },
+    {
+     "key": "creator",
+     "channel": "Creators (paid per verified visitor)",
+     "regs": 200,
+     "show": 50.0,
+     "visitors": 100,
+     "spend": 15000,
+     "cpv": 150
+    },
+    {
+     "key": "ref",
+     "channel": "Squad referrals",
+     "regs": 420,
+     "show": 78.6,
+     "visitors": 330,
+     "spend": 14694,
+     "cpv": 45
+    }
+   ],
+   "registrations": 3186,
+   "registered_visitors": 2508,
+   "walkins": 163,
+   "unique_visitors": 2670,
+   "spend": 238989,
+   "budget": 300000,
+   "cost_per_visitor": 89,
+   "blended_show": 78.7,
+   "leads_needed": 3982,
+   "peak_day": 1863,
+   "peak_hour_arrivals": 521,
+   "both_day_visitors": 944,
+   "penetration_pct": 0.58,
+   "ops_spend": 25000
+  }
+ },
+ "waterfall": [
+  {
+   "step": "CampusFest 2025 (actual)",
+   "visitors": 2050,
+   "spend": 274000
+  },
+  {
+   "step": "Cut paid prospecting, pay creators per verified visitor",
+   "visitors": 1652,
+   "spend": 162264,
+   "delta": -398,
+   "dspend": -111736
+  },
+  {
+   "step": "Club Squad League: 45 colleges, starts 12 weeks out",
+   "visitors": 2719,
+   "spend": 223841,
+   "delta": 1067,
+   "dspend": 61577
+  },
+  {
+   "step": "Past-attendee reactivation on WhatsApp",
+   "visitors": 3160,
+   "spend": 233637,
+   "delta": 441,
+   "dspend": 9796
+  },
+  {
+   "step": "Squad referral unlock (0.14 -> 0.22 referred regs per reg)",
+   "visitors": 3373,
+   "spend": 233455,
+   "delta": 213,
+   "dspend": -182
+  },
+  {
+   "step": "Show-up system: reminders, waitlist release, deposit on paid traffic",
+   "visitors": 3594,
+   "spend": 260748,
+   "delta": 221,
+   "dspend": 27293
+  },
+  {
+   "step": "Scale ambassadors, listings, communities",
+   "visitors": 3714,
+   "spend": 269210,
+   "delta": 120,
+   "dspend": 8462
+  }
+ ],
+ "sensitivity": [
+  {
+   "param": "club_reg_rate",
+   "low": -427,
+   "high": 427
+  },
+  {
+   "param": "colleges",
+   "low": -427,
+   "high": 427
+  },
+  {
+   "param": "students_per_college",
+   "low": -427,
+   "high": 427
+  },
+  {
+   "param": "ref_mult",
+   "low": -167,
+   "high": 167
+  },
+  {
+   "param": "regs_per_amb",
+   "low": -142,
+   "high": 141
+  },
+  {
+   "param": "return_rate",
+   "low": -123,
+   "high": 123
+  },
+  {
+   "param": "reminder_noshow_cut",
+   "low": -23,
+   "high": 22
+  },
+  {
+   "param": "deposit_reg_drop",
+   "low": 6,
+   "high": -7
+  }
+ ],
+ "assumptions": {
+  "base": {
+   "colleges": 45,
+   "students_per_college": 1500,
+   "club_reg_rate": 0.022,
+   "league_fixed": 40000,
+   "league_var": 30,
+   "ambassadors": 60,
+   "regs_per_amb": 9,
+   "still_student": 0.7,
+   "return_rate": 0.3,
+   "returner_show": 0.85,
+   "react_cpr": 15,
+   "organic_regs": 300,
+   "community_regs": 240,
+   "paid_spend": 30000,
+   "creator_spend": 15000,
+   "creator_cpv": 150,
+   "creator_pay_per_visit": true,
+   "ref_mult": 0.22,
+   "ref_cpr": 35,
+   "deposit_on": true,
+   "deposit_reg_drop": 0.15,
+   "deposit_noshow_cut": 0.4,
+   "reminder_noshow_cut": 0.1,
+   "blocked_recovery": 0.5,
+   "ops_spend": 25000,
+   "budget": 300000
+  },
+  "stretch": {
+   "colleges": 65,
+   "students_per_college": 1500,
+   "club_reg_rate": 0.026,
+   "league_fixed": 60000,
+   "league_var": 30,
+   "ambassadors": 85,
+   "regs_per_amb": 10,
+   "still_student": 0.7,
+   "return_rate": 0.4,
+   "returner_show": 0.88,
+   "react_cpr": 15,
+   "organic_regs": 375,
+   "community_regs": 300,
+   "paid_spend": 30000,
+   "creator_spend": 22000,
+   "creator_cpv": 150,
+   "creator_pay_per_visit": true,
+   "ref_mult": 0.3,
+   "ref_cpr": 35,
+   "deposit_on": true,
+   "deposit_reg_drop": 0.15,
+   "deposit_noshow_cut": 0.4,
+   "reminder_noshow_cut": 0.15,
+   "blocked_recovery": 0.7,
+   "ops_spend": 30000,
+   "budget": 400000
+  },
+  "downside": {
+   "colleges": 45,
+   "students_per_college": 1500,
+   "club_reg_rate": 0.015,
+   "league_fixed": 40000,
+   "league_var": 30,
+   "ambassadors": 60,
+   "regs_per_amb": 9,
+   "still_student": 0.7,
+   "return_rate": 0.2,
+   "returner_show": 0.85,
+   "react_cpr": 15,
+   "organic_regs": 300,
+   "community_regs": 240,
+   "paid_spend": 30000,
+   "creator_spend": 15000,
+   "creator_cpv": 150,
+   "creator_pay_per_visit": true,
+   "ref_mult": 0.15,
+   "ref_cpr": 35,
+   "deposit_on": true,
+   "deposit_reg_drop": 0.15,
+   "deposit_noshow_cut": 0.4,
+   "reminder_noshow_cut": 0.0,
+   "blocked_recovery": 0.0,
+   "ops_spend": 25000,
+   "budget": 300000
+  },
+  "bau": {
+   "colleges": 1,
+   "students_per_college": 450,
+   "club_reg_rate": 1.0,
+   "league_fixed": 0,
+   "league_var": 68.88888888888889,
+   "ambassadors": 1,
+   "regs_per_amb": 520,
+   "still_student": 0.7,
+   "return_rate": 0.0,
+   "returner_show": 0.85,
+   "react_cpr": 15,
+   "organic_regs": 250,
+   "community_regs": 200,
+   "paid_spend": 93000,
+   "creator_spend": 59000,
+   "creator_cpv": 337.14285714285717,
+   "creator_pay_per_visit": true,
+   "ref_mult": 0.14285714285714285,
+   "ref_cpr": 54.285714285714285,
+   "deposit_on": false,
+   "deposit_reg_drop": 0.15,
+   "deposit_noshow_cut": 0.4,
+   "reminder_noshow_cut": 0.0,
+   "blocked_recovery": 0.0,
+   "ops_spend": 0,
+   "budget": 300000
+  }
+ },
+ "priors": {
+  "club": {
+   "regs": 450,
+   "show": 0.8555555555555555,
+   "cpr": 68.88888888888889
+  },
+  "amb": {
+   "regs": 520,
+   "show": 0.75,
+   "cpr": 80.76923076923077
+  },
+  "ref": {
+   "regs": 350,
+   "show": 0.7857142857142857,
+   "cpr": 54.285714285714285
+  },
+  "organic": {
+   "regs": 250,
+   "show": 0.78,
+   "cpr": 56.0
+  },
+  "community": {
+   "regs": 200,
+   "show": 0.825,
+   "cpr": 80.0
+  },
+  "paid": {
+   "regs": 680,
+   "show": 0.5,
+   "cpr": 136.76470588235293
+  },
+  "creator": {
+   "regs": 350,
+   "show": 0.5,
+   "cpr": 168.57142857142858
+  }
+ }
+}
