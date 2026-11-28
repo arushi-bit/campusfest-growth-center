@@ -5,7 +5,7 @@
 | What | Where |
 |---|---|
 | 3-slide strategy (PDF) | `Arushi_Gupta_RISA_Growth_APM.pdf` (source: `deck/deck.html`) |
-| Working product (dashboard + campaign/task manager + AI analyst) | **Live: https://YOUR-PROJECT.vercel.app** (no sign-in or key needed). To run it yourself, see [Setup](#7-setup) |
+| Working product (dashboard + campaign/task manager + AI analyst) | **Live: https://campusfest-growth-center-pearl.vercel.app/** (no sign-in or key needed). To run it yourself, see [Setup](#7-setup) |
 | Model behind the numbers | `model/model.py` (Python) and `plan.js` (the same maths, live in the app's 2027 plan tab) |
 | 2025 analysis | `analysis/explore_2025.py` |
 | Tests | `tests/engine.test.js` |
